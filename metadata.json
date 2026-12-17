@@ -1,0 +1,6 @@
+{
+  "name": "Harvest Drive",
+  "description": "A relaxing top-down corn harvesting driving game with upgrades, procedural sound effects, and handcrafted fields.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
